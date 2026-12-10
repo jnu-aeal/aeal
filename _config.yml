@@ -6,14 +6,14 @@
 # 'jekyll serve'. If you change this file, please restart the server process.
 
 # Site settings
-title: 계산신경과학연구실
-short_labname: ChungLab
-email: physi5logy@gmail.com
+title: 전남대학교 건축환경음향연구실
+short_labname: AEALLab
+email: jkryu@jnu.ac.kr
 logo: logo.png
 description: > # 다음 줄에 연구실 소개 입력
-  ChungLab of Computational Neuroscience, Seoul National University; 서울대학교 치과대학 정지훈 교수 감각신경 연구실; Gehoon Chung;
+  Archtecrual and Envrionmental Acoustics Lab, (AEAL), School of Archtectue, Chonnam National University; 전남대학교 건축학부 류종관 교수 건축환경음향 연구실; Jongkwan Ryu;
 baseurl: "" # the subpath of your site, e.g. /blog
-github_username:  ChungLab
+github_username:  mr1ryu
 google-site-verification:
 
 # Build settings
